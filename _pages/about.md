@@ -31,6 +31,7 @@ My research develops efficient and reliable AI systems through cross-layer co-de
 
 Recent News
 ======
+- 2027.01 - Four papers were accepted by ISCAS 2027.
 - 2026.12 - Two papers were accepted by AAAI 2027.
 - 2026.11 - Five papers were accepted by DATE 2027.
 - 2026.09 - Seven papers were accepted by ASPDAC 2027.
