@@ -1,0 +1,442 @@
+[
+  {
+    "title": "Exploring Layer-Wise Information Effectiveness for Post-Training Quantization in Small Language Models",
+    "authors": "H Xiao, Q Yang, D Xie, W Xu, Z Su, R Yang, H Liu, W Zhou, Z Liu, N Wong",
+    "venue": "ACL",
+    "year": "2027",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=tJVWlkoAAAAJ&pagesize=100&citation_for_view=tJVWlkoAAAAJ:WF5omc3nYNoC",
+    "citations": 2,
+    "status": "accepted"
+  },
+  {
+    "title": "Can We Trust LLMs on Memristors? Diving into Reasoning Ability under Non-Ideality",
+    "authors": "T Wu, Y Cheng, C Ding, R Yang, X Feng, W Zhou, Z Liu, N Wong",
+    "venue": "COLM",
+    "year": "2027",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=tJVWlkoAAAAJ&pagesize=100&citation_for_view=tJVWlkoAAAAJ:5nxA0vEk-isC",
+    "citations": 1,
+    "status": "accepted"
+  },
+  {
+    "title": "ABNAT: Attention-Based Noise-Aware Training for Robust Transformers on Analog Compute-in-Memory Systems",
+    "authors": "W Yao, W Zhou, H Shao, Z Ning, Y Chen, Y Feng, K Tang, R Huang",
+    "venue": "ASP-DAC",
+    "year": "2027",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=tJVWlkoAAAAJ&pagesize=100&citation_for_view=tJVWlkoAAAAJ:Wp0gIr-vW9MC",
+    "citations": null,
+    "status": "accepted"
+  },
+  {
+    "title": "NOVA-CIM: Noise- and Correlation-Tolerant Stochastic Interfaces for Analog Compute-in-Memory",
+    "authors": "J Ren, W Yao, H Liu, X Feng, C Hu, Z Liu, K Tang, W Zhou, N Wong",
+    "venue": "ASP-DAC",
+    "year": "2027",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=tJVWlkoAAAAJ&pagesize=100&citation_for_view=tJVWlkoAAAAJ:qxL8FJ1GzNcC",
+    "citations": null,
+    "status": "accepted"
+  },
+  {
+    "title": "ASSERT: Adaptive Stochastic Sampling for Robust Diffusion Models on Analog Compute-in-Memory Hardware",
+    "authors": "Y Feng, Y Chen, W Yao, Y Xie, N Wong, W Zhou, W Kang",
+    "venue": "ASP-DAC",
+    "year": "2027",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=tJVWlkoAAAAJ&pagesize=100&citation_for_view=tJVWlkoAAAAJ:M3ejUd6NZC8C",
+    "citations": null,
+    "status": "accepted"
+  },
+  {
+    "title": "NANQ: Noise-Aware Mixed-Precision Non-Uniform Quantization for Neural Networks on Analog Compute-in-Memory",
+    "authors": "Y Chen, W Yao, S Wang, Y Feng, W Qi, K Tang, N Wong, W Zhou, W Kang",
+    "venue": "ASP-DAC",
+    "year": "2027",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=tJVWlkoAAAAJ&pagesize=100&citation_for_view=tJVWlkoAAAAJ:Zph67rFs4hoC",
+    "citations": null,
+    "status": "accepted"
+  },
+  {
+    "title": "HaLoRA: Hardware-Aware Low-Rank Adaptation for Large Language Models Based on Hybrid Compute-in-Memory Architecture",
+    "authors": "T Wu, C Ding, W Zhou, Y Cheng, X Feng, S Wang, W Xu, C Shi, Z Liu, N Wong",
+    "venue": "ACM TODAES",
+    "year": "2026",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=tJVWlkoAAAAJ&pagesize=100&citation_for_view=tJVWlkoAAAAJ:2osOgNQ5qMEC",
+    "citations": 15,
+    "status": "published"
+  },
+  {
+    "title": "Recall Before You Rank: Similarity-Guided Top-K Reuse for Efficient Long-Context Attention",
+    "authors": "W Yao, W Zhou, H Shao, Y Chen, Z Ning, Y Feng, R Huang, K Tang",
+    "arxiv": "2607.27692",
+    "venue": "AAAI",
+    "year": "2027",
+    "status": "accepted",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=tJVWlkoAAAAJ&pagesize=100&citation_for_view=tJVWlkoAAAAJ:KlAtU1dfN6UC",
+    "citations": 5
+  },
+  {
+    "title": "Noise-Aware Adaptive Sampling for Robust Diffusion Models on Analog Compute-in-Memory",
+    "authors": "Y Feng, W Zhou, Y Lv, H Liu, G Wang, Z Liu, N Wong, W Kang",
+    "venue": "2026 Design, Automation & Test in Europe Conference (DATE), 1-3",
+    "year": "2026",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=tJVWlkoAAAAJ&pagesize=100&citation_for_view=tJVWlkoAAAAJ:8k81kl-MbHgC",
+    "citations": 2,
+    "status": "published"
+  },
+  {
+    "title": "LoopFlash: Multi-Token Self-Drafting and History Reuse for Looped Language Models",
+    "authors": "W Yao, Y Feng, Y Chen, W Zhou",
+    "venue": "arXiv preprint arXiv:2612.26350",
+    "year": "2026",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=tJVWlkoAAAAJ&pagesize=100&citation_for_view=tJVWlkoAAAAJ:L8Ckcad2t8MC",
+    "citations": 1,
+    "status": "preprint"
+  },
+  {
+    "title": "Beyond Autoregression: Diffusion Language Models for Robust Analog In-Memory Generation",
+    "authors": "Y Feng, Y Ye, Y Chen, W Yao, N Wong, W Zhou, W Kang",
+    "arxiv": "2611.32223",
+    "venue": "DATE",
+    "year": "2027",
+    "status": "accepted",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=tJVWlkoAAAAJ&pagesize=100&citation_for_view=tJVWlkoAAAAJ:dhFuZR0502QC",
+    "citations": 1
+  },
+  {
+    "title": "SetCommit: Coordinated Token Commitments for Few-Step Diffusion Language Model Decoding",
+    "authors": "Y Feng, Y Ye, W Yao, Y Chen, N Wong, W Zhou, W Kang",
+    "venue": "arXiv preprint arXiv:2610.31120",
+    "year": "2026",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=tJVWlkoAAAAJ&pagesize=100&citation_for_view=tJVWlkoAAAAJ:mVmsd5A6BfQC",
+    "citations": 1,
+    "status": "preprint"
+  },
+  {
+    "title": "CAFE: Conducting-Cell-Aware Adaptive Differential Encoding for Robust DNN Inference in FeFET-Based Compute-in-Memory",
+    "authors": "W Yao, W Zhou, H Shao, Z Ning, R Huang, K Tang",
+    "arxiv": "2610.19697",
+    "venue": "ICCD",
+    "year": "2026",
+    "status": "accepted",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=tJVWlkoAAAAJ&pagesize=100&citation_for_view=tJVWlkoAAAAJ:4DMP91E08xMC",
+    "citations": 1
+  },
+  {
+    "title": "Hybrid-LUT: Channel-Aware Hybrid Lookup Table and Filtering for Efficient Image Denoising",
+    "authors": "Z Ai, B Li, S Yang, W Shi, W Zhou, B Huang, C Ding, N Wong",
+    "venue": "European Conference on Computer Vision, 383-401",
+    "year": "2026",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=tJVWlkoAAAAJ&pagesize=100&citation_for_view=tJVWlkoAAAAJ:_kc_bZDykSQC",
+    "citations": 1,
+    "status": "published"
+  },
+  {
+    "title": "Approximate Speculative Decoding",
+    "authors": "Y Feng, Z Peng, Y Xie, Y Ye, Y Chen, W Yao, W Zhou, W Kang",
+    "arxiv": "2608.03447",
+    "venue": "AAAI",
+    "year": "2027",
+    "status": "accepted",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=tJVWlkoAAAAJ&pagesize=100&citation_for_view=tJVWlkoAAAAJ:YOwf2qJgpHMC",
+    "citations": 1
+  },
+  {
+    "title": "Guard-of-Sink: Selective KV-Cache Protection for Noise-Resilient LLM Inference on Analog Compute-in-Memory Systems",
+    "authors": "Y Feng, W Zhou, Y Ma, Y Chen, W Yao, Y Xie, N Wong, W Kang",
+    "venue": "arXiv preprint arXiv:2607.29076",
+    "year": "2026",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=tJVWlkoAAAAJ&pagesize=100&citation_for_view=tJVWlkoAAAAJ:ULOm3_A8WrAC",
+    "citations": 1,
+    "status": "preprint"
+  },
+  {
+    "title": "PatchINR: Patch-Based Implicit Neural Representations for Efficient and Scalable Inference",
+    "authors": "J Ren, W Zhou, T Wu, Y Cheng, X Feng, Z Liu, N Wong",
+    "venue": "arXiv preprint arXiv:2606.25534",
+    "year": "2026",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=tJVWlkoAAAAJ&pagesize=100&citation_for_view=tJVWlkoAAAAJ:kNdYIx-mwKoC",
+    "citations": 1,
+    "status": "preprint"
+  },
+  {
+    "title": "ASIQ: Adaptive-Scale Integer Quantization with 1FeFET–1RRAM Cells for Efficient LLM Inference on Analog Compute-in-Memory Systems",
+    "authors": "W Yao, W Zhou, Z Ning, R Zhu, Y Chen, Y Feng, Y Ma, H Shao, R Huang, K Tang",
+    "arxiv": "2612.16186",
+    "venue": "DATE",
+    "year": "2027",
+    "status": "accepted",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=tJVWlkoAAAAJ&pagesize=100&citation_for_view=tJVWlkoAAAAJ:7PzlFSSx8tAC",
+    "citations": null
+  },
+  {
+    "title": "Frequency-View Consistency Learning for Robust Vision Transformers on Analog CIM Hardware",
+    "authors": "Y Chen, Y Xie, Y Feng, H Liu, C Hu, W Zhou, W Kang",
+    "venue": "2026 8th International Conference on Circuits and Systems (ICCS), 49-54",
+    "year": "2026",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=tJVWlkoAAAAJ&pagesize=100&citation_for_view=tJVWlkoAAAAJ:ZeXyd9-uunAC",
+    "citations": null,
+    "status": "published"
+  },
+  {
+    "title": "ScaleLUT: A Fully-Parallel Configurable LUT-Based Accelerator for Real-Time Multi-Scale Super-Resolution",
+    "authors": "B Li, C Ding, Z Ai, W Shi, B Jiang, W Zhou, B Huang, J Ren, H Yu, N Wong",
+    "arxiv": "2609.16508",
+    "venue": "ASP-DAC",
+    "year": "2027",
+    "status": "accepted",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=tJVWlkoAAAAJ&pagesize=100&citation_for_view=tJVWlkoAAAAJ:aqlVkmm33-oC",
+    "citations": null
+  },
+  {
+    "title": "When Guidance Goes Off-Scale: Recalibrating Diffusion Transformers under Analog Compute-in-Memory Nonidealities",
+    "authors": "W Yao, W Zhou",
+    "venue": "arXiv preprint arXiv:2608.19644",
+    "year": "2026",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=tJVWlkoAAAAJ&pagesize=100&citation_for_view=tJVWlkoAAAAJ:4TOpqqG69KYC",
+    "citations": null,
+    "status": "preprint"
+  },
+  {
+    "title": "EdgeSC: Universal Stochastic Computing Architecture for Efficient Edge Detection",
+    "authors": "X Feng, W Zhou, T Wu, Z Liu, M Li, N Wong",
+    "venue": "Proceedings of the 63rd ACM/IEEE Design Automation Conference, 1-7",
+    "year": "2026",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=tJVWlkoAAAAJ&pagesize=100&citation_for_view=tJVWlkoAAAAJ:9ZlFYXVOiuMC",
+    "citations": null,
+    "status": "published"
+  },
+  {
+    "title": "ROMER: Expert Replacement and Router Calibration for Robust MoE LLMs on Analog Compute-in-Memory Systems",
+    "authors": "W Zhou, Y Feng, Y Chen, T Wu, W Xu, W Qi, Z Liu, W Kang, N Wong",
+    "venue": "arXiv preprint arXiv:2605.11800",
+    "year": "2026",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=tJVWlkoAAAAJ&pagesize=100&citation_for_view=tJVWlkoAAAAJ:3fE2CSJIrl8C",
+    "citations": null,
+    "status": "preprint"
+  },
+  {
+    "title": "Toward Reliable Analog In-Memory Computing: Co-Design of Hardware-Aware Input Processing and Accuracy-Optimized Weight Mapping",
+    "authors": "G Wang, G Zhao, Y Xie, M Wang, W Zhou, H Liu, Y Feng, Y Lv, W Kang",
+    "venue": "2026 International Symposium of Electronics Design Automation (ISEDA), 140-145",
+    "year": "2026",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=tJVWlkoAAAAJ&pagesize=100&citation_for_view=tJVWlkoAAAAJ:QIV2ME_5wuYC",
+    "citations": null,
+    "status": "published"
+  },
+  {
+    "title": "From SMURF to HI-SMURF: Scalable Multivariate Nonlinear Function Approximation via Compact Stochastic Architectures",
+    "authors": "X Feng, W Zhou, T Wu, Z Liu, M Li, N Wong",
+    "venue": "IEEE Transactions on Computers",
+    "year": "2026",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=tJVWlkoAAAAJ&pagesize=100&citation_for_view=tJVWlkoAAAAJ:MXK_kJrjxJIC",
+    "citations": null,
+    "status": "published"
+  },
+  {
+    "title": "Activation-Free Implicit Neural Representation via Finite-State-Machine Based Stochastic Computing",
+    "authors": "X Feng, W Zhou, T Wu, M Li, Z Liu, N Wong",
+    "venue": "2026 31st Asia and South Pacific Design Automation Conference (ASP-DAC …",
+    "year": "2026",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=tJVWlkoAAAAJ&pagesize=100&citation_for_view=tJVWlkoAAAAJ:0EnyYjriUFMC",
+    "citations": null,
+    "status": "published"
+  },
+  {
+    "title": "Towards Robust RRAM-Based Vision Transformer Models with Noise-Aware Knowledge Distillation",
+    "authors": "W Zhou, Z Liu, T Wu, C Ding, Y Ren, N Wong",
+    "venue": "2025 Design, Automation & Test in Europe Conference (DATE)",
+    "year": "2025",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=tJVWlkoAAAAJ&pagesize=100&citation_for_view=tJVWlkoAAAAJ:Y0pCki6q_DkC",
+    "citations": 8,
+    "status": "published"
+  },
+  {
+    "title": "Re-activating frozen primitives for 3D Gaussian splatting",
+    "authors": "Y Cheng, B Huang, W Zhou, T Wu, Z Liu, G Chesi, N Wong",
+    "venue": "Proceedings of the 33rd ACM International Conference on Multimedia, 7578-7586",
+    "year": "2025",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=tJVWlkoAAAAJ&pagesize=100&citation_for_view=tJVWlkoAAAAJ:Se3iqnhoufwC",
+    "citations": 7,
+    "status": "published"
+  },
+  {
+    "title": "Binary Weight Multi-Bit Activation Quantization for Compute-in-Memory CNN Accelerators",
+    "authors": "W Zhou, Z Liu, Y Ren, N Wong",
+    "venue": "IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems",
+    "year": "2025",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=tJVWlkoAAAAJ&pagesize=100&citation_for_view=tJVWlkoAAAAJ:eQOLeE2rZwMC",
+    "citations": 7,
+    "status": "published"
+  },
+  {
+    "title": "Hpd: Hybrid projection decomposition for robust state space models on analog cim hardware",
+    "authors": "Y Feng, W Zhou, Y Lyu, H Liu, Z Liu, N Wong, W Kang",
+    "venue": "2025 IEEE 16th International Conference on ASIC (ASICON), 1-4",
+    "year": "2025",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=tJVWlkoAAAAJ&pagesize=100&citation_for_view=tJVWlkoAAAAJ:_FxGoFyzp5QC",
+    "citations": 6,
+    "status": "published"
+  },
+  {
+    "title": "Perspective-aware 3d gaussian inpainting with multi-view consistency",
+    "authors": "Y Cheng, B Huang, T Wu, W Zhou, C Ding, Z Liu, G Chesi, N Wong",
+    "venue": "2025 IEEE/CVF International Conference on Computer Vision (ICCV), 28503-28513",
+    "year": "2025",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=tJVWlkoAAAAJ&pagesize=100&citation_for_view=tJVWlkoAAAAJ:roLk4NBRz8UC",
+    "citations": 6,
+    "status": "published"
+  },
+  {
+    "title": "Enhancing robustness of implicit neural representations against weight perturbations",
+    "authors": "W Zhou, Y Cheng, Z Liu, T Wu, C Zhang, N Wong",
+    "venue": "ICASSP 2025-2025 IEEE International Conference on Acoustics, Speech and …",
+    "year": "2025",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=tJVWlkoAAAAJ&pagesize=100&citation_for_view=tJVWlkoAAAAJ:UeHWp8X0CEIC",
+    "citations": 6,
+    "status": "published"
+  },
+  {
+    "title": "Extending straight-through estimation for robust neural networks on analog cim hardware",
+    "authors": "Y Feng, W Zhou, Y Lyu, Y Zhang, Z Liu, N Wong, W Kang",
+    "venue": "2025 IEEE 16th International Conference on ASIC (ASICON), 1-4",
+    "year": "2025",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=tJVWlkoAAAAJ&pagesize=100&citation_for_view=tJVWlkoAAAAJ:ufrVoPGSRksC",
+    "citations": 5,
+    "status": "published"
+  },
+  {
+    "title": "A Time- and Energy-Efficient CNN with Dense Connections on Memristor-Based Chips",
+    "authors": "W Zhou, Y Ren, J Zhou, T Hou, N Wong",
+    "arxiv": "2508.12251",
+    "doi": "10.1109/ASICON58565.2023.10396267",
+    "venue": "ASICON",
+    "year": "2023",
+    "status": "published",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=tJVWlkoAAAAJ&pagesize=100&citation_for_view=tJVWlkoAAAAJ:qjMakFHDy7sC",
+    "citations": 5
+  },
+  {
+    "title": "Anchortp: Resilient llm inference with state-preserving elastic tensor parallelism",
+    "authors": "W Xu, C Chen, H Xiao, K Li, J Xiong, C Zhang, W Zhou, C Tao, Y Bai, B Yu, N Wong",
+    "venue": "arXiv preprint arXiv:2511.11617",
+    "year": "2025",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=tJVWlkoAAAAJ&pagesize=100&citation_for_view=tJVWlkoAAAAJ:UebtZRa9Y70C",
+    "citations": 4,
+    "status": "preprint"
+  },
+  {
+    "title": "Distribution-Aware Hadamard Quantization for Hardware-Efficient Implicit Neural Representations",
+    "authors": "W Zhou, J Ren, T Wu, Y Cheng, Z Liu, N Wong",
+    "venue": "2025 IEEE International Conference on Multimedia and Expo (ICME), 1-6",
+    "year": "2025",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=tJVWlkoAAAAJ&pagesize=100&citation_for_view=tJVWlkoAAAAJ:LkGwnXOMwfcC",
+    "citations": 4,
+    "status": "published"
+  },
+  {
+    "title": "RRAM-based isotropic CNNs with high robustness and resource Utilization rate",
+    "authors": "W Zhou, Y Ren, J Zhou, C Ding, Z Liu, N Wong",
+    "venue": "2025 9th IEEE Electron Devices Technology & Manufacturing Conference (EDTM), 1-3",
+    "year": "2025",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=tJVWlkoAAAAJ&pagesize=100&citation_for_view=tJVWlkoAAAAJ:YsMSGLbcyi4C",
+    "citations": 4,
+    "status": "published"
+  },
+  {
+    "title": "QuadINR: Hardware-Efficient Implicit Neural Representations Through Quadratic Activation",
+    "authors": "W Zhou, B Li, J Ren, T Wu, Z Ai, Z Liu, N Wong",
+    "venue": "IEEE Transactions on Circuits and Systems II: Express Briefs",
+    "year": "2025",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=tJVWlkoAAAAJ&pagesize=100&citation_for_view=tJVWlkoAAAAJ:W7OEmFMy1HYC",
+    "citations": 2,
+    "status": "published"
+  },
+  {
+    "title": "MINR: Efficient Implicit Neural Representations for Multi-Image Encoding",
+    "authors": "W Zhou, T Wu, Z Liu, Y Cheng, C Zhang, N Wong",
+    "venue": "ICASSP 2025-2025 IEEE International Conference on Acoustics, Speech and …",
+    "year": "2025",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=tJVWlkoAAAAJ&pagesize=100&citation_for_view=tJVWlkoAAAAJ:9yKSN-GCB0IC",
+    "citations": 2,
+    "status": "published"
+  },
+  {
+    "title": "Hybrid module with multiple receptive fields and self-attention layers for medical image segmentation",
+    "authors": "W Qi, W Zhou, N Wong, SC Chan",
+    "venue": "ICASSP 2024-2024 IEEE International Conference on Acoustics, Speech and …",
+    "year": "2024",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=tJVWlkoAAAAJ&pagesize=100&citation_for_view=tJVWlkoAAAAJ:u-x6o8ySG0sC",
+    "citations": 9,
+    "status": "published"
+  },
+  {
+    "title": "Physics-informed learning for versatile RRAM reset and retention simulation",
+    "authors": "T Hou, Y Ren, W Zhou, C Li, Z Wang, HB Chen, N Wong",
+    "venue": "2024 29th Asia and South Pacific Design Automation Conference (ASP-DAC), 746-751",
+    "year": "2024",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=tJVWlkoAAAAJ&pagesize=100&citation_for_view=tJVWlkoAAAAJ:d1gkVwhDpl0C",
+    "citations": 5,
+    "status": "published"
+  },
+  {
+    "title": "A hardware-aware neural architecture search pareto front exploration for in-memory computing",
+    "authors": "Z Guan, W Zhou, Y Ren, R Xie, H Yu, N Wong",
+    "venue": "2022 IEEE 16th International Conference on Solid-State & Integrated Circuit …",
+    "year": "2022",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=tJVWlkoAAAAJ&pagesize=100&citation_for_view=tJVWlkoAAAAJ:IjCSPb-OGe4C",
+    "citations": 11,
+    "status": "published"
+  },
+  {
+    "title": "R2S-CIM: Random-Reference Stochastic Interface for ADC-Less Analog Compute-in-Memory",
+    "authors": "",
+    "venue": "arXiv",
+    "year": "",
+    "url": "",
+    "citations": null,
+    "status": "preprint"
+  },
+  {
+    "title": "Scale-CIM: A Stochastic-Computing Interface for Configurable Precision in Analog CIM Systems",
+    "authors": "",
+    "venue": "arXiv",
+    "year": "",
+    "url": "",
+    "citations": null,
+    "status": "preprint"
+  },
+  {
+    "title": "TrainCIM: Design Space Exploration of Heterogeneous Multi-Core Compute-in-Memory Architectures for AI Training",
+    "authors": "",
+    "venue": "arXiv",
+    "year": "",
+    "url": "",
+    "citations": null,
+    "status": "preprint"
+  },
+  {
+    "title": "PIMScope: Package-Aware Analytical Modeling and Design-Space Exploration of Heterogeneous In-Memory Computing Systems for LLM Training",
+    "authors": "",
+    "venue": "arXiv",
+    "year": "",
+    "url": "",
+    "citations": null,
+    "status": "preprint"
+  },
+  {
+    "title": "RECAP: Recent-Context-Aware KV-Cache Pruning for Efficient Long-Context Speculative Decoding",
+    "authors": "",
+    "venue": "arXiv",
+    "year": "",
+    "url": "",
+    "citations": null,
+    "status": "preprint"
+  },
+  {
+    "title": "CoCommit: Coordinating Parallel Token Commitment in Few-Step Diffusion Large Language Models",
+    "authors": "",
+    "venue": "arXiv",
+    "year": "",
+    "url": "",
+    "citations": null,
+    "status": "preprint"
+  }
+]

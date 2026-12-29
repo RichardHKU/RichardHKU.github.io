@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% unless page.url == '/' %}{{ page.title }} · {% endunless %}Wenyong Zhou</title>
+  <meta name="description" content="Wenyong Zhou — {{ page.title }}. Computer architecture, compute-in-memory and efficient, reliable AI systems.">
+  <link rel="stylesheet" href="/assets/css/academic.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <a class="brand" href="/">Wenyong Zhou</a>
+  <nav aria-label="Main">
+    {% for link in site.data.navigation.main %}
+    <a href="{{ link.url }}"{% if page.url == link.url %} aria-current="page"{% endif %}>{{ link.title }}</a>
+    {% endfor %}
+  </nav>
+</header>
+<main id="main">
+  {% if page.url == '/' %}{{ content }}{% else %}
+  <article class="prose">
+    <h1>{{ page.title }}</h1>
+    {{ content }}
+  </article>
+  {% endif %}
+</main>
+<footer>© {{ site.time | date: '%Y' }} Wenyong Zhou <a href="/blogs/">Reading guide</a> <a href="/cv/">Research statement &amp; CV</a></footer>
+</body>
+</html>

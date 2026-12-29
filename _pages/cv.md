@@ -1,11 +1,14 @@
 ---
-layout: archive
-title: "CV"
+layout: academic
+title: "Curriculum Vitae"
 permalink: /cv/
-author_profile: true
 redirect_from:
   - /resume
 ---
+
+[Download CV (PDF)](/_pages/pdf/Wenyong_Zhou_CV_English.pdf)
+
+## Research statement
 
 My research focuses on **Efficient and Reliable AI Systems**. As foundation models continue to grow in parameter count, context length, and deployment scale, the central challenge facing AI systems is no longer simply insufficient compute. Instead, it is the increasingly severe systemic mismatch among computation, memory, data movement, communication, numerical precision, and hardware reliability.
 

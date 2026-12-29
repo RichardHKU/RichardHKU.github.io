@@ -1,87 +1,101 @@
 ---
+layout: academic
+title: Publications
 permalink: /publications/
-title: "Publications"
 ---
 
-## 1. Efficient AI Computing Platforms
+[Google Scholar](https://scholar.google.com/citations?user=tJVWlkoAAAAJ&hl=en)
 
-I develop memory-centric, heterogeneous, and system-aware computing platforms that reduce data movement, conversion overhead, and integration bottlenecks in AI workloads.
+<sup>*</sup> Co-first authors &nbsp; · &nbsp; <sup>†</sup> Co-corresponding authors
 
-- **R2S-CIM: Random-Reference Stochastic Interface for ADC-Less Analog Compute-in-Memory** *(arXiv)*  
-  > **TL;DR.** A stochastic interface that removes high-cost ADCs from analog CIM while retaining flexible data representation, reducing conversion overhead for efficient AI execution.
+## Conference papers
 
-- **NOVA-CIM: Noise- and Correlation-Tolerant Stochastic Interfaces for Analog Compute-in-Memory** *(ASP-DAC 2027, accepted)*  
-  > **TL;DR.** A stochastic CIM interface that mitigates analog noise and correlation, improving the practical efficiency and reliability of in-memory AI computation.
+<div class="paper" id="C31"><small>[C31]</small><div>H Xiao, Q Yang, D Xie, W Xu, Z Su, R Yang, H Liu, <strong>W Zhou</strong>, Z Liu, N Wong, “<a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;oe=ASCII&amp;user=tJVWlkoAAAAJ&amp;pagesize=100&amp;citation_for_view=tJVWlkoAAAAJ:WF5omc3nYNoC">Exploring Layer-Wise Information Effectiveness for Post-Training Quantization in Small Language Models</a>”. <em>Annual Meeting of the Association for Computational Linguistics (ACL), 2027</em></div></div>
 
-- **Scale-CIM: A Stochastic-Computing Interface for Configurable Precision in Analog CIM Systems** *(arXiv)*  
-  > **TL;DR.** A configurable-precision stochastic interface that allows analog CIM systems to adapt computation cost to workload accuracy requirements.
+<div class="paper" id="C30"><small>[C30]</small><div>T Wu, Y Cheng, C Ding, R Yang, X Feng, <strong>W Zhou</strong>, Z Liu, N Wong, “<a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;oe=ASCII&amp;user=tJVWlkoAAAAJ&amp;pagesize=100&amp;citation_for_view=tJVWlkoAAAAJ:5nxA0vEk-isC">Can We Trust LLMs on Memristors? Diving into Reasoning Ability under Non-Ideality</a>”. <em>Conference on Language Modeling (COLM), 2027</em></div></div>
 
-- **TrainCIM: Design Space Exploration of Heterogeneous Multi-Core Compute-in-Memory Architectures for AI Training** *(arXiv)*  
-  > **TL;DR.** A design-space exploration framework for heterogeneous multi-core CIM architectures that exposes system-level tradeoffs in efficient AI training.
+<div class="paper" id="C29"><small>[C29]</small><div>W Yao<sup>*</sup>, <strong>W Zhou</strong><sup>*</sup>, H Shao, Z Ning, Y Chen, Y Feng, K Tang, R Huang, “<a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;oe=ASCII&amp;user=tJVWlkoAAAAJ&amp;pagesize=100&amp;citation_for_view=tJVWlkoAAAAJ:Wp0gIr-vW9MC">ABNAT: Attention-Based Noise-Aware Training for Robust Transformers on Analog Compute-in-Memory Systems</a>”. <em>Asia and South Pacific Design Automation Conference (ASP-DAC), 2027</em></div></div>
 
-- **PIMScope: Package-Aware Analytical Modeling and Design-Space Exploration of Heterogeneous In-Memory Computing Systems for LLM Training** *(arXiv)*  
-  > **TL;DR.** A package-aware analytical modeling framework for evaluating how compute, memory, communication, and packaging choices shape the efficiency of LLM training systems.
+<div class="paper" id="C28"><small>[C28]</small><div>J Ren, W Yao, H Liu, X Feng, C Hu, Z Liu, K Tang, <strong>W Zhou</strong><sup>†</sup>, N Wong<sup>†</sup>, “<a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;oe=ASCII&amp;user=tJVWlkoAAAAJ&amp;pagesize=100&amp;citation_for_view=tJVWlkoAAAAJ:qxL8FJ1GzNcC">NOVA-CIM: Noise- and Correlation-Tolerant Stochastic Interfaces for Analog Compute-in-Memory</a>”. <em>Asia and South Pacific Design Automation Conference (ASP-DAC), 2027</em></div></div>
+
+<div class="paper" id="C27"><small>[C27]</small><div>Y Feng, Y Chen, W Yao, Y Xie, N Wong, <strong>W Zhou</strong><sup>†</sup>, W Kang<sup>†</sup>, “<a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;oe=ASCII&amp;user=tJVWlkoAAAAJ&amp;pagesize=100&amp;citation_for_view=tJVWlkoAAAAJ:M3ejUd6NZC8C">ASSERT: Adaptive Stochastic Sampling for Robust Diffusion Models on Analog Compute-in-Memory Hardware</a>”. <em>Asia and South Pacific Design Automation Conference (ASP-DAC), 2027</em></div></div>
+
+<div class="paper" id="C26"><small>[C26]</small><div>Y Chen, W Yao, S Wang, Y Feng, W Qi, K Tang, N Wong, <strong>W Zhou</strong><sup>†</sup>, W Kang<sup>†</sup>, “<a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;oe=ASCII&amp;user=tJVWlkoAAAAJ&amp;pagesize=100&amp;citation_for_view=tJVWlkoAAAAJ:Zph67rFs4hoC">NANQ: Noise-Aware Mixed-Precision Non-Uniform Quantization for Neural Networks on Analog Compute-in-Memory</a>”. <em>Asia and South Pacific Design Automation Conference (ASP-DAC), 2027</em></div></div>
+
+<div class="paper" id="C25"><small>[C25]</small><div>W Yao<sup>*</sup>, <strong>W Zhou</strong><sup>*</sup>, H Shao, Y Chen, Z Ning, Y Feng, R Huang, K Tang, “<a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;oe=ASCII&amp;user=tJVWlkoAAAAJ&amp;pagesize=100&amp;citation_for_view=tJVWlkoAAAAJ:KlAtU1dfN6UC">Recall Before You Rank: Similarity-Guided Top-K Reuse for Efficient Long-Context Attention</a>”. <em>AAAI Conference on Artificial Intelligence (AAAI), 2027</em></div></div>
+
+<div class="paper" id="C24"><small>[C24]</small><div>Y Feng, Y Ye, Y Chen, W Yao, N Wong, <strong>W Zhou</strong><sup>†</sup>, W Kang<sup>†</sup>, “<a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;oe=ASCII&amp;user=tJVWlkoAAAAJ&amp;pagesize=100&amp;citation_for_view=tJVWlkoAAAAJ:dhFuZR0502QC">Beyond Autoregression: Diffusion Language Models for Robust Analog In-Memory Generation</a>”. <em>Design, Automation &amp; Test in Europe Conference (DATE), 2027</em></div></div>
+
+<div class="paper" id="C23"><small>[C23]</small><div>Y Feng, Z Peng, Y Xie, Y Ye, Y Chen, W Yao, <strong>W Zhou</strong><sup>†</sup>, W Kang<sup>†</sup>, “<a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;oe=ASCII&amp;user=tJVWlkoAAAAJ&amp;pagesize=100&amp;citation_for_view=tJVWlkoAAAAJ:YOwf2qJgpHMC">Approximate Speculative Decoding</a>”. <em>AAAI Conference on Artificial Intelligence (AAAI), 2027</em></div></div>
+
+<div class="paper" id="C22"><small>[C22]</small><div>W Yao<sup>*</sup>, <strong>W Zhou</strong><sup>*</sup>, Z Ning, R Zhu, Y Chen, Y Feng, Y Ma, H Shao, R Huang, K Tang, “<a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;oe=ASCII&amp;user=tJVWlkoAAAAJ&amp;pagesize=100&amp;citation_for_view=tJVWlkoAAAAJ:7PzlFSSx8tAC">ASIQ: Adaptive-Scale Integer Quantization with 1FeFET–1RRAM Cells for Efficient LLM Inference on Analog Compute-in-Memory Systems</a>”. <em>Design, Automation &amp; Test in Europe Conference (DATE), 2027</em></div></div>
+
+<div class="paper" id="C21"><small>[C21]</small><div>B Li, C Ding, Z Ai, W Shi, B Jiang, <strong>W Zhou</strong>, B Huang, J Ren, H Yu, N Wong, “<a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;oe=ASCII&amp;user=tJVWlkoAAAAJ&amp;pagesize=100&amp;citation_for_view=tJVWlkoAAAAJ:aqlVkmm33-oC">ScaleLUT: A Fully-Parallel Configurable LUT-Based Accelerator for Real-Time Multi-Scale Super-Resolution</a>”. <em>Asia and South Pacific Design Automation Conference (ASP-DAC), 2027</em></div></div>
+
+<div class="paper" id="C20"><small>[C20]</small><div>Y Feng<sup>*</sup>, <strong>W Zhou</strong><sup>*</sup>, Y Lv, H Liu, G Wang, Z Liu, N Wong, W Kang, “<a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;oe=ASCII&amp;user=tJVWlkoAAAAJ&amp;pagesize=100&amp;citation_for_view=tJVWlkoAAAAJ:8k81kl-MbHgC">Noise-Aware Adaptive Sampling for Robust Diffusion Models on Analog Compute-in-Memory</a>”. <em>Design, Automation &amp; Test in Europe Conference (DATE), 2026, pp. 1-3</em></div></div>
+
+<div class="paper" id="C19"><small>[C19]</small><div>W Yao<sup>*</sup>, <strong>W Zhou</strong><sup>*</sup>, H Shao, Z Ning, R Huang, K Tang, “<a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;oe=ASCII&amp;user=tJVWlkoAAAAJ&amp;pagesize=100&amp;citation_for_view=tJVWlkoAAAAJ:4DMP91E08xMC">CAFE: Conducting-Cell-Aware Adaptive Differential Encoding for Robust DNN Inference in FeFET-Based Compute-in-Memory</a>”. <em>IEEE International Conference on Computer Design (ICCD), 2026</em></div></div>
+
+<div class="paper" id="C18"><small>[C18]</small><div>Z Ai, B Li, S Yang, W Shi, <strong>W Zhou</strong>, B Huang, C Ding, N Wong, “<a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;oe=ASCII&amp;user=tJVWlkoAAAAJ&amp;pagesize=100&amp;citation_for_view=tJVWlkoAAAAJ:_kc_bZDykSQC">Hybrid-LUT: Channel-Aware Hybrid Lookup Table and Filtering for Efficient Image Denoising</a>”. <em>European Conference on Computer Vision (ECCV), 2026, pp. 383-401</em></div></div>
+
+<div class="paper" id="C17"><small>[C17]</small><div>Y Chen, Y Xie, Y Feng, H Liu, C Hu, <strong>W Zhou</strong><sup>†</sup>, W Kang<sup>†</sup>, “<a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;oe=ASCII&amp;user=tJVWlkoAAAAJ&amp;pagesize=100&amp;citation_for_view=tJVWlkoAAAAJ:ZeXyd9-uunAC">Frequency-View Consistency Learning for Robust Vision Transformers on Analog CIM Hardware</a>”. <em>International Conference on Circuits and Systems (ICCS), 2026, pp. 49-54</em></div></div>
+
+<div class="paper" id="C16"><small>[C16]</small><div>X Feng<sup>*</sup>, <strong>W Zhou</strong><sup>*</sup>, T Wu, Z Liu, M Li, N Wong, “<a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;oe=ASCII&amp;user=tJVWlkoAAAAJ&amp;pagesize=100&amp;citation_for_view=tJVWlkoAAAAJ:9ZlFYXVOiuMC">EdgeSC: Universal Stochastic Computing Architecture for Efficient Edge Detection</a>”. <em>ACM/IEEE Design Automation Conference (DAC), 2026, pp. 1-7</em></div></div>
+
+<div class="paper" id="C15"><small>[C15]</small><div>G Wang, G Zhao, Y Xie, M Wang, <strong>W Zhou</strong>, H Liu, Y Feng, Y Lv, W Kang, “<a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;oe=ASCII&amp;user=tJVWlkoAAAAJ&amp;pagesize=100&amp;citation_for_view=tJVWlkoAAAAJ:QIV2ME_5wuYC">Toward Reliable Analog In-Memory Computing: Co-Design of Hardware-Aware Input Processing and Accuracy-Optimized Weight Mapping</a>”. <em>International Symposium of Electronics Design Automation (ISEDA), 2026, pp. 140-145</em></div></div>
+
+<div class="paper" id="C14"><small>[C14]</small><div>X Feng<sup>*</sup>, <strong>W Zhou</strong><sup>*</sup>, T Wu, M Li, Z Liu, N Wong, “<a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;oe=ASCII&amp;user=tJVWlkoAAAAJ&amp;pagesize=100&amp;citation_for_view=tJVWlkoAAAAJ:0EnyYjriUFMC">Activation-Free Implicit Neural Representation via Finite-State-Machine Based Stochastic Computing</a>”. <em>Asia and South Pacific Design Automation Conference (ASP-DAC), 2026</em></div></div>
+
+<div class="paper" id="C13"><small>[C13]</small><div><strong>W Zhou</strong><sup>*</sup>, Z Liu<sup>*</sup>, T Wu, C Ding, Y Ren, N Wong, “<a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;oe=ASCII&amp;user=tJVWlkoAAAAJ&amp;pagesize=100&amp;citation_for_view=tJVWlkoAAAAJ:Y0pCki6q_DkC">Towards Robust RRAM-Based Vision Transformer Models with Noise-Aware Knowledge Distillation</a>”. <em>Design, Automation &amp; Test in Europe Conference (DATE), 2025</em></div></div>
+
+<div class="paper" id="C12"><small>[C12]</small><div>Y Cheng, B Huang, <strong>W Zhou</strong>, T Wu, Z Liu, G Chesi, N Wong, “<a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;oe=ASCII&amp;user=tJVWlkoAAAAJ&amp;pagesize=100&amp;citation_for_view=tJVWlkoAAAAJ:Se3iqnhoufwC">Re-activating frozen primitives for 3D Gaussian splatting</a>”. <em>ACM International Conference on Multimedia (ACM MM), 2025, pp. 7578-7586</em></div></div>
+
+<div class="paper" id="C11"><small>[C11]</small><div>Y Feng<sup>*</sup>, <strong>W Zhou</strong><sup>*</sup>, Y Lyu, H Liu, Z Liu, N Wong, W Kang, “<a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;oe=ASCII&amp;user=tJVWlkoAAAAJ&amp;pagesize=100&amp;citation_for_view=tJVWlkoAAAAJ:_FxGoFyzp5QC">Hpd: Hybrid projection decomposition for robust state space models on analog cim hardware</a>”. <em>IEEE International Conference on ASIC (ASICON), 2025, pp. 1-4</em></div></div>
+
+<div class="paper" id="C10"><small>[C10]</small><div>Y Cheng, B Huang, T Wu, <strong>W Zhou</strong>, C Ding, Z Liu, G Chesi, N Wong, “<a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;oe=ASCII&amp;user=tJVWlkoAAAAJ&amp;pagesize=100&amp;citation_for_view=tJVWlkoAAAAJ:roLk4NBRz8UC">Perspective-aware 3d gaussian inpainting with multi-view consistency</a>”. <em>IEEE/CVF International Conference on Computer Vision (ICCV), 2025, pp. 28503-28513</em></div></div>
+
+<div class="paper" id="C9"><small>[C9]</small><div><strong>W Zhou</strong><sup>*</sup>, Y Cheng<sup>*</sup>, Z Liu, T Wu, C Zhang, N Wong, “<a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;oe=ASCII&amp;user=tJVWlkoAAAAJ&amp;pagesize=100&amp;citation_for_view=tJVWlkoAAAAJ:UeHWp8X0CEIC">Enhancing robustness of implicit neural representations against weight perturbations</a>”. <em>IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP), 2025</em></div></div>
+
+<div class="paper" id="C8"><small>[C8]</small><div>Y Feng<sup>*</sup>, <strong>W Zhou</strong><sup>*</sup>, Y Lyu, Y Zhang, Z Liu, N Wong, W Kang, “<a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;oe=ASCII&amp;user=tJVWlkoAAAAJ&amp;pagesize=100&amp;citation_for_view=tJVWlkoAAAAJ:ufrVoPGSRksC">Extending straight-through estimation for robust neural networks on analog cim hardware</a>”. <em>IEEE International Conference on ASIC (ASICON), 2025, pp. 1-4</em></div></div>
+
+<div class="paper" id="C7"><small>[C7]</small><div><strong>W Zhou</strong><sup>*</sup>, J Ren<sup>*</sup>, T Wu, Y Cheng, Z Liu, N Wong, “<a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;oe=ASCII&amp;user=tJVWlkoAAAAJ&amp;pagesize=100&amp;citation_for_view=tJVWlkoAAAAJ:LkGwnXOMwfcC">Distribution-Aware Hadamard Quantization for Hardware-Efficient Implicit Neural Representations</a>”. <em>IEEE International Conference on Multimedia and Expo (ICME), 2025, pp. 1-6</em></div></div>
+
+<div class="paper" id="C6"><small>[C6]</small><div><strong>W Zhou</strong><sup>*</sup>, Y Ren<sup>*</sup>, J Zhou, C Ding, Z Liu, N Wong, “<a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;oe=ASCII&amp;user=tJVWlkoAAAAJ&amp;pagesize=100&amp;citation_for_view=tJVWlkoAAAAJ:YsMSGLbcyi4C">RRAM-based isotropic CNNs with high robustness and resource Utilization rate</a>”. <em>IEEE Electron Devices Technology and Manufacturing Conference (EDTM), 2025, pp. 1-3</em></div></div>
+
+<div class="paper" id="C5"><small>[C5]</small><div><strong>W Zhou</strong><sup>*</sup>, T Wu<sup>*</sup>, Z Liu, Y Cheng, C Zhang, N Wong, “<a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;oe=ASCII&amp;user=tJVWlkoAAAAJ&amp;pagesize=100&amp;citation_for_view=tJVWlkoAAAAJ:9yKSN-GCB0IC">MINR: Efficient Implicit Neural Representations for Multi-Image Encoding</a>”. <em>IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP), 2025</em></div></div>
+
+<div class="paper" id="C4"><small>[C4]</small><div>W Qi<sup>*</sup>, <strong>W Zhou</strong><sup>*</sup>, N Wong, SC Chan, “<a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;oe=ASCII&amp;user=tJVWlkoAAAAJ&amp;pagesize=100&amp;citation_for_view=tJVWlkoAAAAJ:u-x6o8ySG0sC">Hybrid module with multiple receptive fields and self-attention layers for medical image segmentation</a>”. <em>IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP), 2024</em></div></div>
+
+<div class="paper" id="C3"><small>[C3]</small><div>T Hou, Y Ren, <strong>W Zhou</strong>, C Li, Z Wang, HB Chen, N Wong, “<a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;oe=ASCII&amp;user=tJVWlkoAAAAJ&amp;pagesize=100&amp;citation_for_view=tJVWlkoAAAAJ:d1gkVwhDpl0C">Physics-informed learning for versatile RRAM reset and retention simulation</a>”. <em>Asia and South Pacific Design Automation Conference (ASP-DAC), 2024, pp. 746-751</em></div></div>
+
+<div class="paper" id="C2"><small>[C2]</small><div><strong>W Zhou</strong><sup>*</sup>, Y Ren<sup>*</sup>, J Zhou, T Hou, N Wong, “<a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;oe=ASCII&amp;user=tJVWlkoAAAAJ&amp;pagesize=100&amp;citation_for_view=tJVWlkoAAAAJ:qjMakFHDy7sC">A Time- and Energy-Efficient CNN with Dense Connections on Memristor-Based Chips</a>”. <em>IEEE International Conference on ASIC (ASICON), 2023</em></div></div>
+
+<div class="paper" id="C1"><small>[C1]</small><div>Z Guan<sup>*</sup>, <strong>W Zhou</strong><sup>*</sup>, Y Ren, R Xie, H Yu, N Wong, “<a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;oe=ASCII&amp;user=tJVWlkoAAAAJ&amp;pagesize=100&amp;citation_for_view=tJVWlkoAAAAJ:IjCSPb-OGe4C">A hardware-aware neural architecture search pareto front exploration for in-memory computing</a>”. <em>IEEE International Conference on Solid-State and Integrated Circuit Technology (ICSICT), 2022</em></div></div>
 
 
-## 2. Hardware-Aware Model Representation and Adaptation
+## Journal articles
 
-I redesign model precision, numerical representation, and adaptation mechanisms so that models can better exploit the capabilities of resource-constrained hardware.
+<div class="paper" id="J4"><small>[J4]</small><div>T Wu, C Ding, <strong>W Zhou</strong>, Y Cheng, X Feng, S Wang, W Xu, C Shi, Z Liu, N Wong, “<a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;oe=ASCII&amp;user=tJVWlkoAAAAJ&amp;pagesize=100&amp;citation_for_view=tJVWlkoAAAAJ:2osOgNQ5qMEC">HaLoRA: Hardware-Aware Low-Rank Adaptation for Large Language Models Based on Hybrid Compute-in-Memory Architecture</a>”. <em>ACM Transactions on Design Automation of Electronic Systems (TODAES), 2026</em></div></div>
 
-- **Binary Weight Multi-Bit Activation Quantization for Compute-in-Memory CNN Accelerators** *(IEEE TCAD)*  
-  > **TL;DR.** A hardware-efficient quantization scheme that combines binary weights with multi-bit activations to reduce the cost of CIM-based CNN inference.
+<div class="paper" id="J3"><small>[J3]</small><div>X Feng<sup>*</sup>, <strong>W Zhou</strong><sup>*</sup>, T Wu, Z Liu, M Li, N Wong, “<a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;oe=ASCII&amp;user=tJVWlkoAAAAJ&amp;pagesize=100&amp;citation_for_view=tJVWlkoAAAAJ:MXK_kJrjxJIC">From SMURF to HI-SMURF: Scalable Multivariate Nonlinear Function Approximation via Compact Stochastic Architectures</a>”. <em>IEEE Transactions on Computers, 2026</em></div></div>
 
-- **NANQ: Noise-Aware Mixed-Precision Non-Uniform Quantization for Neural Networks on Analog Compute-in-Memory** *(ASP-DAC 2027, accepted)*  
-  > **TL;DR.** A noise-aware mixed-precision quantization method that assigns precision non-uniformly across a model, jointly improving efficiency and robustness on analog CIM hardware.
+<div class="paper" id="J2"><small>[J2]</small><div><strong>W Zhou</strong><sup>*</sup>, Z Liu<sup>*</sup>, Y Ren, N Wong, “<a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;oe=ASCII&amp;user=tJVWlkoAAAAJ&amp;pagesize=100&amp;citation_for_view=tJVWlkoAAAAJ:eQOLeE2rZwMC">Binary Weight Multi-Bit Activation Quantization for Compute-in-Memory CNN Accelerators</a>”. <em>IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems, 2025</em></div></div>
 
-- **Exploring Layer-Wise Information Effectiveness for Post-Training Quantization in Small Language Models** *(ACL 2027, accepted)*  
-  > **TL;DR.** A layer-wise analysis of information effectiveness that guides post-training quantization decisions for small language models.
-
-- **ASIQ: Adaptive-Scale Integer Quantization with 1FeFET–1RRAM Cells for Efficient LLM Inference on Analog Compute-in-Memory Systems** *(arXiv)*  
-  > **TL;DR.** An adaptive-scale integer quantization approach co-designed with hybrid 1FeFET–1RRAM hardware to improve the efficiency of LLM inference.
-
-- **HaLoRA: Hardware-Aware Low-Rank Adaptation for Large Language Models Based on Hybrid Compute-in-Memory Architecture** *(ACM TODAES)*  
-  > **TL;DR.** A hardware-aware LoRA framework that redesigns low-rank adaptation around the resource and architectural constraints of hybrid CIM systems.
+<div class="paper" id="J1"><small>[J1]</small><div><strong>W Zhou</strong><sup>*</sup>, B Li<sup>*</sup>, J Ren, T Wu, Z Ai, Z Liu, N Wong, “<a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;oe=ASCII&amp;user=tJVWlkoAAAAJ&amp;pagesize=100&amp;citation_for_view=tJVWlkoAAAAJ:W7OEmFMy1HYC">QuadINR: Hardware-Efficient Implicit Neural Representations Through Quadratic Activation</a>”. <em>IEEE Transactions on Circuits and Systems II: Express Briefs, 2025</em></div></div>
 
 
-## 3. Efficient Foundation-Model Execution and Generation
+## Preprints
 
-I reduce the computational, memory, and sequential bottlenecks of foundation-model inference by rethinking attention, caching, verification, and generation strategies.
+<div class="paper" id="P7"><small>[P7]</small><div>W Yao, Y Feng, Y Chen<sup>†</sup>, <strong>W Zhou</strong><sup>†</sup>, “<a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;oe=ASCII&amp;user=tJVWlkoAAAAJ&amp;pagesize=100&amp;citation_for_view=tJVWlkoAAAAJ:L8Ckcad2t8MC">LoopFlash: Multi-Token Self-Drafting and History Reuse for Looped Language Models</a>”. <em>arXiv preprint arXiv:2612.26350, 2026</em></div></div>
 
-- **Recall Before You Rank: Similarity-Guided Top-K Reuse for Efficient Long-Context Attention** *(arXiv)*  
-  > **TL;DR.** A similarity-guided top-*k* reuse strategy that avoids redundant work in long-context attention while preserving retrieval quality.
+<div class="paper" id="P6"><small>[P6]</small><div>Y Feng, Y Ye, W Yao, Y Chen, N Wong, <strong>W Zhou</strong><sup>†</sup>, W Kang<sup>†</sup>, “<a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;oe=ASCII&amp;user=tJVWlkoAAAAJ&amp;pagesize=100&amp;citation_for_view=tJVWlkoAAAAJ:mVmsd5A6BfQC">SetCommit: Coordinated Token Commitments for Few-Step Diffusion Language Model Decoding</a>”. <em>arXiv preprint arXiv:2610.31120, 2026</em></div></div>
 
-- **Approximate Speculative Decoding** *(arXiv)*  
-  > **TL;DR.** A speculative decoding framework that strategically relaxes exact verification to reduce the sequential cost of autoregressive language-model generation.
+<div class="paper" id="P5"><small>[P5]</small><div>Y Feng<sup>*</sup>, <strong>W Zhou</strong><sup>*</sup>, Y Ma, Y Chen, W Yao, Y Xie, N Wong, W Kang, “<a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;oe=ASCII&amp;user=tJVWlkoAAAAJ&amp;pagesize=100&amp;citation_for_view=tJVWlkoAAAAJ:ULOm3_A8WrAC">Guard-of-Sink: Selective KV-Cache Protection for Noise-Resilient LLM Inference on Analog Compute-in-Memory Systems</a>”. <em>arXiv preprint arXiv:2607.29076, 2026</em></div></div>
 
-- **RECAP: Recent-Context-Aware KV-Cache Pruning for Efficient Long-Context Speculative Decoding** *(arXiv)*  
-  > **TL;DR.** A recent-context-aware KV-cache pruning method that reduces memory and computation overhead in long-context speculative decoding.
+<div class="paper" id="P4"><small>[P4]</small><div>J Ren<sup>*</sup>, <strong>W Zhou</strong><sup>*</sup>, T Wu, Y Cheng, X Feng, Z Liu, N Wong, “<a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;oe=ASCII&amp;user=tJVWlkoAAAAJ&amp;pagesize=100&amp;citation_for_view=tJVWlkoAAAAJ:kNdYIx-mwKoC">PatchINR: Patch-Based Implicit Neural Representations for Efficient and Scalable Inference</a>”. <em>arXiv preprint arXiv:2606.25534, 2026</em></div></div>
 
-- **CoCommit: Coordinating Parallel Token Commitment in Few-Step Diffusion Large Language Models** *(arXiv)*  
-  > **TL;DR.** A coordinated token-commitment mechanism that improves parallel generation efficiency in few-step diffusion language models.
+<div class="paper" id="P3"><small>[P3]</small><div>W Yao<sup>*†</sup>, <strong>W Zhou</strong><sup>*†</sup>, “<a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;oe=ASCII&amp;user=tJVWlkoAAAAJ&amp;pagesize=100&amp;citation_for_view=tJVWlkoAAAAJ:4TOpqqG69KYC">When Guidance Goes Off-Scale: Recalibrating Diffusion Transformers under Analog Compute-in-Memory Nonidealities</a>”. <em>arXiv preprint arXiv:2608.19644, 2026</em></div></div>
 
+<div class="paper" id="P2"><small>[P2]</small><div><strong>W Zhou</strong><sup>*</sup>, Y Feng<sup>*</sup>, Y Chen, T Wu, W Xu, W Qi, Z Liu, W Kang, N Wong, “<a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;oe=ASCII&amp;user=tJVWlkoAAAAJ&amp;pagesize=100&amp;citation_for_view=tJVWlkoAAAAJ:3fE2CSJIrl8C">ROMER: Expert Replacement and Router Calibration for Robust MoE LLMs on Analog Compute-in-Memory Systems</a>”. <em>arXiv preprint arXiv:2605.11800, 2026</em></div></div>
 
-## 4. Reliable AI under Approximation and Hardware Imperfections
-
-I study how approximation and physical nonidealities propagate through AI workloads, and develop cross-layer methods that preserve robust model behavior.
-
-- **ABNAT: Attention-Based Noise-Aware Training for Robust Transformers on Analog Compute-in-Memory Systems** *(ASP-DAC 2027, accepted)*  
-  > **TL;DR.** An attention-based noise-aware training method that improves Transformer robustness to analog CIM nonidealities.
-
-- **ASSERT: Adaptive Stochastic Sampling for Robust Diffusion Models on Analog Compute-in-Memory Hardware** *(ASP-DAC 2027, accepted)*  
-  > **TL;DR.** An adaptive stochastic sampling strategy that maintains diffusion-model generation quality under noisy analog CIM computation.
-
-- **Guard-of-Sink: Selective KV-Cache Protection for Noise-Resilient LLM Inference on Analog Compute-in-Memory Systems** *(arXiv)*  
-  > **TL;DR.** A selective protection mechanism that identifies and safeguards critical KV-cache states, improving LLM reliability under analog CIM noise.
-
-- **ROMER: Expert Replacement and Router Calibration for Robust MoE LLMs on Analog Compute-in-Memory Systems** *(arXiv)*  
-  > **TL;DR.** A cross-layer robustness framework that combines expert replacement and router calibration to stabilize MoE LLM inference under CIM nonidealities.
-
-- **Beyond Autoregression: Diffusion Language Models for Robust Analog In-Memory Generation** *(arXiv)*  
-  > **TL;DR.** An investigation of diffusion language models as a generation paradigm that can be more resilient than autoregressive decoding under analog in-memory computation errors.
-
-- **When Guidance Goes Off-Scale: Recalibrating Diffusion Transformers under Analog Compute-in-Memory Nonidealities** *(arXiv)*  
-  > **TL;DR.** A recalibration method that restores effective guidance in diffusion Transformers affected by analog CIM errors.
-
-- **Can We Trust LLMs on Memristors? Diving into Reasoning Ability under Non-Ideality** *(COLM 2027, accepted)*  
-  > **TL;DR.** A systematic study of how memristor nonidealities affect LLM reasoning behavior, revealing reliability challenges beyond conventional task-level accuracy.
-
+<div class="paper" id="P1"><small>[P1]</small><div>W Xu, C Chen, H Xiao, K Li, J Xiong, C Zhang, <strong>W Zhou</strong>, C Tao, Y Bai, B Yu, N Wong, “<a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;oe=ASCII&amp;user=tJVWlkoAAAAJ&amp;pagesize=100&amp;citation_for_view=tJVWlkoAAAAJ:UebtZRa9Y70C">Anchortp: Resilient llm inference with state-preserving elastic tensor parallelism</a>”. <em>arXiv preprint arXiv:2511.11617, 2025</em></div></div>

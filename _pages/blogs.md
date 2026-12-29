@@ -1,5 +1,5 @@
 ---
-layout: archive
+layout: academic
 title: "Research Reading Guide"
 permalink: /blogs/
 author_profile: true
