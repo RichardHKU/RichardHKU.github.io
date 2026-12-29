@@ -2,6 +2,7 @@
 layout: academic
 title: "Curriculum Vitae"
 permalink: /cv/
+redirect_to: /_pages/pdf/Wenyong_Zhou_CV_English.pdf
 redirect_from:
   - /resume
 ---

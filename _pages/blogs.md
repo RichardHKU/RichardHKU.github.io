@@ -2,6 +2,7 @@
 layout: academic
 title: "Research Reading Guide"
 permalink: /blogs/
+redirect_to: /research/
 author_profile: true
 ---
 
