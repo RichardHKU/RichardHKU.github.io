@@ -10,9 +10,9 @@ permalink: /publications/
 
 ## Conference papers
 
-<div class="paper" id="C41"><small>[C41]</small><div>Y Chen<sup>*</sup>, S Wang<sup>*</sup>, Y Yao, J Guo, N Wong, <strong>W Zhou</strong><sup>†</sup>, W Kang<sup>†</sup>, “Sparse-Sensor Thermal Reconstruction and Thermal-Drift Modeling for 3D eFlash CIM”. <em>IEEE International Symposium on Circuits and Systems (ISCAS), 2027</em></div></div>
+<div class="paper" id="C41"><small>[C41]</small><div>Y Chen, S Wang, Y Yao, J Guo, N Wong, <strong>W Zhou</strong><sup>†</sup>, W Kang<sup>†</sup>, “Sparse-Sensor Thermal Reconstruction and Thermal-Drift Modeling for 3D eFlash CIM”. <em>IEEE International Symposium on Circuits and Systems (ISCAS), 2027</em></div></div>
 
-<div class="paper" id="C40"><small>[C40]</small><div><strong>W Zhou</strong><sup>*</sup>, W Yao<sup>*</sup>, J Ren, Y Chen, Y Feng, K Tang, N Wong<sup>†</sup>, “Precision Bounds for Stochastic Computing under Finite Sampling and Bounded Count Perturbations”. <em>IEEE International Symposium on Circuits and Systems (ISCAS), 2027</em></div></div>
+<div class="paper" id="C40"><small>[C40]</small><div><strong>W Zhou</strong><sup>*</sup>, W Yao<sup>*</sup>, J Ren, Y Chen, Y Feng, K Tang, N Wong, “Precision Bounds for Stochastic Computing under Finite Sampling and Bounded Count Perturbations”. <em>IEEE International Symposium on Circuits and Systems (ISCAS), 2027</em></div></div>
 
 <div class="paper" id="C39"><small>[C39]</small><div>Y Feng, Y Ma, Y Chen, N Wong, <strong>W Zhou</strong><sup>†</sup>, W Kang<sup>†</sup>, “Guard-of-Sink: Selective KV Cache Protection for Noise-Resilient LLM Inference on Analog CIM”. <em>IEEE International Symposium on Circuits and Systems (ISCAS), 2027</em></div></div>
 
@@ -20,7 +20,7 @@ permalink: /publications/
 
 <div class="paper" id="C37"><small>[C37]</small><div>Y Xie, Y Chen, Y Feng, W Yao, X He, C Hu, <strong>W Zhou</strong><sup>†</sup>, W Kang<sup>†</sup>, “CNKD: Clean-to-Noise Knowledge Distillation for Robust Vision Transformers on Analog CIM”. <em>Design, Automation &amp; Test in Europe Conference (DATE), 2027</em></div></div>
 
-<div class="paper" id="C36"><small>[C36]</small><div>J Ren<sup>*</sup>, W Yao<sup>*</sup>, H Liu, X Feng, B Li, T Wu, <strong>W Zhou</strong><sup>†</sup>, N Wong<sup>†</sup>, “Scale-CIM: A Stochastic-Computing Interface for Configurable Precision in Analog CIM Systems”. <em>Design, Automation &amp; Test in Europe Conference (DATE), 2027</em></div></div>
+<div class="paper" id="C36"><small>[C36]</small><div>J Ren, W Yao, H Liu, X Feng, B Li, T Wu, <strong>W Zhou</strong><sup>†</sup>, N Wong<sup>†</sup>, “Scale-CIM: A Stochastic-Computing Interface for Configurable Precision in Analog CIM Systems”. <em>Design, Automation &amp; Test in Europe Conference (DATE), 2027</em></div></div>
 
 <div class="paper" id="C35"><small>[C35]</small><div>Y Feng, Y Ye, Y Chen, W Yao, N Wong, <strong>W Zhou</strong><sup>†</sup>, W Kang<sup>†</sup>, “<a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;oe=ASCII&amp;user=tJVWlkoAAAAJ&amp;pagesize=100&amp;citation_for_view=tJVWlkoAAAAJ:dhFuZR0502QC">Beyond Autoregression: Diffusion Language Models for Robust Analog In-Memory Generation</a>”. <em>Design, Automation &amp; Test in Europe Conference (DATE), 2027</em></div></div>
 
@@ -32,7 +32,7 @@ permalink: /publications/
 
 <div class="paper" id="C31"><small>[C31]</small><div>Y Chen, <strong>W Zhou</strong><sup>†</sup>, S Wang, Y Feng, W Yao, Y Xie, W Kang<sup>†</sup>, “InfoCIM: An Information-Theoretic Framework for Modeling and Design of Noise-Limited Analog CIM”. <em>Asia and South Pacific Design Automation Conference (ASP-DAC), 2027</em></div></div>
 
-<div class="paper" id="C30"><small>[C30]</small><div>Y Chen<sup>*</sup>, S Wang<sup>*</sup>, Y Yao, W Yao, Y Lu, <strong>W Zhou</strong><sup>†</sup>, W Kang<sup>†</sup>, “STRIDE: Sparse Thermal Reconstruction-Informed Differential Encoding for Thermally Stable 3D-Integrated Analog CIM”. <em>Asia and South Pacific Design Automation Conference (ASP-DAC), 2027</em></div></div>
+<div class="paper" id="C30"><small>[C30]</small><div>Y Chen, S Wang, Y Yao, W Yao, Y Lu, <strong>W Zhou</strong><sup>†</sup>, W Kang<sup>†</sup>, “STRIDE: Sparse Thermal Reconstruction-Informed Differential Encoding for Thermally Stable 3D-Integrated Analog CIM”. <em>Asia and South Pacific Design Automation Conference (ASP-DAC), 2027</em></div></div>
 
 <div class="paper" id="C29"><small>[C29]</small><div>W Yao<sup>*</sup>, <strong>W Zhou</strong><sup>*</sup>, H Shao, Z Ning, Y Chen, Y Feng, K Tang, R Huang, “<a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;oe=ASCII&amp;user=tJVWlkoAAAAJ&amp;pagesize=100&amp;citation_for_view=tJVWlkoAAAAJ:Wp0gIr-vW9MC">ABNAT: Attention-Based Noise-Aware Training for Robust Transformers on Analog Compute-in-Memory Systems</a>”. <em>Asia and South Pacific Design Automation Conference (ASP-DAC), 2027</em></div></div>
 
@@ -95,7 +95,7 @@ permalink: /publications/
 
 ## Journal articles
 
-<div class="paper" id="J6"><small>[J6]</small><div>J Ren<sup>*</sup>, W Yao<sup>*</sup>, X Feng, H Liu, B Li, K Tang, <strong>W Zhou</strong><sup>†</sup>, N Wong<sup>†</sup>, “Stochastic Interfaces for Analog Compute-in-Memory: Modeling, Architecture, and Mixed-Bitstream Optimization”. <em>IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (TCAD), 2027</em></div></div>
+<div class="paper" id="J6"><small>[J6]</small><div>J Ren, W Yao, X Feng, H Liu, B Li, K Tang, <strong>W Zhou</strong><sup>†</sup>, N Wong<sup>†</sup>, “Stochastic Interfaces for Analog Compute-in-Memory: Modeling, Architecture, and Mixed-Bitstream Optimization”. <em>IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (TCAD), 2027</em></div></div>
 
 <div class="paper" id="J5"><small>[J5]</small><div>T Hou, S Cai, Y Wen, X Yang, <strong>W Zhou</strong>, Z Wang, H-B Chen, B Yu, “EMSparse: Analytical EM–IR Assessment via Thermal Sparsification”. <em>IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (TCAD), 2027</em></div></div>
 
