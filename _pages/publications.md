@@ -91,9 +91,9 @@ permalink: /publications/
 
 ## Journal articles
 
-<div class="paper" id="J6"><small>[J6]</small><div>J Ren<sup>*</sup>, W Yao<sup>*</sup>, X Feng, H Liu, B Li, K Tang, <strong>W Zhou</strong><sup>†</sup>, N Wong<sup>†</sup>, “Stochastic Interfaces for Analog Compute-in-Memory: Modeling, Architecture, and Mixed-Bitstream Optimization”. <em>IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (TCAD), Accepted</em></div></div>
+<div class="paper" id="J6"><small>[J6]</small><div>J Ren<sup>*</sup>, W Yao<sup>*</sup>, X Feng, H Liu, B Li, K Tang, <strong>W Zhou</strong><sup>†</sup>, N Wong<sup>†</sup>, “Stochastic Interfaces for Analog Compute-in-Memory: Modeling, Architecture, and Mixed-Bitstream Optimization”. <em>IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (TCAD), 2027</em></div></div>
 
-<div class="paper" id="J5"><small>[J5]</small><div>T Hou, S Cai, Y Wen, X Yang, <strong>W Zhou</strong>, Z Wang, H-B Chen, B Yu, “EMSparse: Analytical EM–IR Assessment via Thermal Sparsification”. <em>IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (TCAD), Accepted</em></div></div>
+<div class="paper" id="J5"><small>[J5]</small><div>T Hou, S Cai, Y Wen, X Yang, <strong>W Zhou</strong>, Z Wang, H-B Chen, B Yu, “EMSparse: Analytical EM–IR Assessment via Thermal Sparsification”. <em>IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (TCAD), 2027</em></div></div>
 
 <div class="paper" id="J4"><small>[J4]</small><div>T Wu<sup>*</sup>, C Ding<sup>*</sup>, <strong>W Zhou</strong><sup>*</sup>, Y Cheng, X Feng, S Wang, W Xu, C Shi, Z Liu, N Wong, “<a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;oe=ASCII&amp;user=tJVWlkoAAAAJ&amp;pagesize=100&amp;citation_for_view=tJVWlkoAAAAJ:2osOgNQ5qMEC">HaLoRA: Hardware-Aware Low-Rank Adaptation for Large Language Models Based on Hybrid Compute-in-Memory Architecture</a>”. <em>ACM Transactions on Design Automation of Electronic Systems (TODAES), 2026</em></div></div>
 
