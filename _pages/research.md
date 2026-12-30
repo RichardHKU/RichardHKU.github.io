@@ -11,11 +11,10 @@ A common thread is reuse. Reusing an attention ranking can save work. Reusing a 
 <section class="thread" id="systems">
   <h2>Topic 01</h2>
   <h3>Efficient AI Systems</h3>
-  <p>Each new token asks the model to revisit much of the same context. What can we carry forward? My work explores reuse at three points in generation: selecting context, verifying drafts and predicting several tokens at once.</p>
+  <p>Each new token asks the model to revisit much of the same context. What can we carry forward? I study how to reuse attention rankings when selecting context and how to verify draft tokens more efficiently.</p>
   <ol class="road">
-    <li><time datetime="2026-07">Jul 2026 · AAAI 2027</time><a href="/publications/#C25"><b>C25</b> Recall Before You Rank</a><span>Reuse a previous top-k selection when attention queries are similar.</span></li>
-    <li><time datetime="2026-08">Aug 2026 · AAAI 2027</time><a href="/publications/#C23"><b>C23</b> Approximate Speculative Decoding</a><span>Explore how relaxing draft verification affects the cost of decoding.</span></li>
-    <li><time datetime="2026-12">Dec 2026 · arXiv</time><a href="/publications/#P7"><b>P7</b> LoopFlash</a><span>Use a looped model’s own history to draft several tokens at a time.</span></li>
+    <li><time datetime="2026-07">Jul 2026 · AAAI 2027</time><a href="/publications/#C31"><b>C31</b> Recall Before You Rank</a><span>Reuse a previous top-k selection when attention queries are similar.</span></li>
+    <li><time datetime="2026-08">Aug 2026 · AAAI 2027</time><a href="/publications/#C30"><b>C30</b> Approximate Speculative Decoding</a><span>Explore how relaxing draft verification affects the cost of decoding.</span></li>
   </ol>
 </section>
 <section class="thread" id="architecture">
@@ -25,7 +24,7 @@ A common thread is reuse. Reusing an attention ranking can save work. Reusing a 
   <ol class="road">
     <li><time datetime="2022">2022 · ICSICT</time><a href="/publications/#C1"><b>C1</b> Hardware-aware search</a><span>Compare network designs under the constraints of in-memory computing.</span></li>
     <li><time datetime="2025">2025 · IEEE TCAD</time><a href="/publications/#J2"><b>J2</b> Asymmetric precision</a><span>Pair binary weights with multi-bit activations in CNN accelerators.</span></li>
-    <li><time datetime="2027">2027 · ASP-DAC · Accepted</time><a href="/publications/#C28"><b>C28</b> NOVA-CIM</a><span>Design stochastic interfaces that tolerate noise and correlation in analog arrays.</span></li>
+    <li><time datetime="2027">2027 · ASP-DAC · Accepted</time><a href="/publications/#C26"><b>C26</b> NOVA-CIM</a><span>Design stochastic interfaces that tolerate noise and correlation in analog arrays.</span></li>
   </ol>
 </section>
 <section class="thread" id="reliability">
@@ -33,9 +32,9 @@ A common thread is reuse. Reusing an attention ranking can save work. Reusing a 
   <h3>Reliable AI</h3>
   <p>When a device introduces an error, where does it matter most? I study how to train models for noisy hardware, which states to protect during inference and whether hardware errors change a language model’s reasoning.</p>
   <ol class="road">
-    <li><time datetime="2025">2025 · DATE</time><a href="/publications/#C13"><b>C13</b> Noise-aware distillation</a><span>Train vision transformers to tolerate noise in resistive memory.</span></li>
-    <li><time datetime="2026-07">Jul 2026 · arXiv</time><a href="/publications/#P5"><b>P5</b> Guard-of-Sink</a><span>Protect the KV-cache entries most vulnerable to analog noise during generation.</span></li>
-    <li><time datetime="2027">2027 · COLM · Accepted</time><a href="/publications/#C30"><b>C30</b> Can We Trust LLMs on Memristors?</a><span>Test how device imperfections affect the ability to reason through a problem.</span></li>
+    <li><time datetime="2025">2025 · DATE</time><a href="/publications/#C6"><b>C6</b> Noise-aware distillation</a><span>Train vision transformers to tolerate noise in resistive memory.</span></li>
+    <li><time datetime="2026">2026 · COLM · Accepted</time><a href="/publications/#C21"><b>C21</b> Can We Trust LLMs on Memristors?</a><span>Test how device imperfections affect the ability to reason through a problem.</span></li>
+    <li><time datetime="2027">2027 · ISCAS · Accepted</time><a href="/publications/#C37"><b>C37</b> Guard-of-Sink</a><span>Protect the KV-cache entries most vulnerable to analog noise during generation.</span></li>
   </ol>
 </section>
 

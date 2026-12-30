@@ -15,7 +15,8 @@ permalink: /news/
 - **Sep 2026** · Seven papers accepted at ASP-DAC 2027.
 - **Aug 2026** · Two papers accepted at ICCD 2026.
 - **Apr 2026** · One paper accepted by IEEE TC.
-- **Feb 2026** · One paper accepted at DAC 2026 and one by ACM TODAES.
+- **Feb 2026** · One paper accepted at DAC 2026.
+- **Feb 2026** · One paper accepted by ACM TODAES.
 
 ## 2025
 
